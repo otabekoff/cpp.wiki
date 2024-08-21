@@ -2,6 +2,8 @@
 
 ***
 
+> ### As of this documentation is mostly for Uzbek readers, English version goes behind Uzbek version.
+
 > ### This is not an official documentation of C++ and created by learner and enthusiast coders.
 
 ***
