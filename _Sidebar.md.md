@@ -1,6 +1,5 @@
-<h1 class="no-border" style="border-bottom:none!important">
 # I. Fundamentals of C++
-</div>
+
 
 ## [Introduction to C++](Introduction-to-C++)
 
