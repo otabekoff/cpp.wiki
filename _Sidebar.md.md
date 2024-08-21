@@ -1,23 +1,23 @@
-## I. Fundamentals of C++
+# I. Fundamentals of C++
 
-### [Introduction to C++](Introduction-to-C++)
+## [Introduction to C++](Introduction-to-C++)
 
-- [What is C++?](https://github.com/otabekoff/cpp/wiki/Introduction-to-C˖˖#what-is-c)
-- [History and evolution of C++](https://github.com/otabekoff/cpp/wiki/Introduction-to-C˖˖#history-and-evolution-of-c)
-- [Advantages and use cases of C++](https://github.com/otabekoff/cpp/wiki/Introduction-to-C˖˖#advantages-and-use-cases-of-c)
-- [Setting up a C++ development environment](https://github.com/otabekoff/cpp/wiki/Introduction-to-C˖˖#setting-up-a-c-development-environment)
+- [What is C++?](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6#what-is-c)
+- [History and evolution of C++](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6#history-and-evolution-of-c)
+- [Advantages and use cases of C++](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6#advantages-and-use-cases-of-c)
+- [Setting up a C++ development environment](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6#setting-up-a-c-development-environment)
 
-### [Basic Syntax and Structure](Basic-Syntax-and-Structure)
+## [Basic Syntax and Structure](Basic-Syntax-and-Structure)
 
-* [C++ program structure]()
-* [Comments]()
-* [Variables and data types]()
-* [Operators]()
-* [Input/output]()
-* [Control flow]()
-* [Functions]()
+* [C++ program structure](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Comments](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Variables and data types](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Operators](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Input/output](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Control flow](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Functions](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
 
-### [Data Structures](Data-Structures)
+## [Data Structures](Data-Structures)
 
 * [Arrays](Arrays)
 * [Strings](Strings)
@@ -25,80 +25,63 @@
 * [Pointers](Pointers)
 * [Dynamic memory allocation](Dynamic-memory-allocation)
 
-### [Object-Oriented Programming (OOP)](Object-Oriented-Programming)
+## [Object-Oriented Programming (OOP)](Object-Oriented-Programming)
 
-* Classes and objects
-* Encapsulation
-* Inheritance
-* Polymorphism
-* Abstraction
+* [Classes and objects](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Encapsulation](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Inheritance](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Polymorphism](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Abstraction](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
 
 ## II. Intermediate C++
 
 ### [Advanced Functions](Advanced-Functions)
-* Function overloading
-* Function templates
-* Inline functions
-* Lambda expressions
+* [Function overloading](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Function templates](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Inline functions](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Lambda expressions](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
 
 ### [Standard Template Library (STL)](Standard-Template-Library)
-* Containers
-* Algorithms
-* Iterators
+* [Containers](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Algorithms](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Iterators](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
 
 ### [File Handling](File-Handling)
-* Reading from and writing to files
-* File streams
-* Error handling
+* [Reading from and writing to files](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [File streams](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Error handling](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
 
 ### [Exception Handling](Exception-Handling)
-* `try`, `catch`, `throw`
-* Exception classes
-* Best practices
+* [try, catch, throw](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Exception classes](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Best practices](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
 
 ## III. Advanced C++
 
 ### [Operator Overloading](Operator-Overloading)
-* Overloading arithmetic operators
-* Overloading comparison operators
-* Overloading stream operators
+* [Overloading arithmetic operators](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Overloading comparison operators](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Overloading stream operators](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
 
 ### [Templates and Generic Programming](Templates-and-Generic-Programming)
-* Class templates
-* Function templates
-* Template specialization
-* Variadic templates
+* [Class templates](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Function templates](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Template specialization](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Variadic templates](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
 
 ### [Smart Pointers](Smart-Pointers)
-* `unique_ptr`
-* `shared_ptr`
-* `weak_ptr`
-* Benefits
+* [unique_ptr](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [shared_ptr](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [weak_ptr](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Benefits](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
 
 ### [Concurrency and Multithreading](Concurrency-and-Multithreading)
-* Threads
-* Mutexes
-* Condition variables
-* Atomic operations
+* [Threads](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Mutexes](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Condition variables](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Atomic operations](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
 
 ### [The C++ Memory Model](The-C++-Memory-Model)
-* Stack and heap
-* Memory leaks
-* Dangling pointers
-* Tools for memory debugging
-
-### [Modern C++ Features](Modern-C++-Features)
-* Move semantics
-* Range-based for loops
-* `auto` keyword
-* ... other features ...
-
-### [Best Practices and Coding Standards](Best-Practices-and-Coding-Standards)
-* Naming conventions
-* Code formatting
-* Error handling
-* Performance optimization
-
-## Additional Topics
-### [C++ for Specific Domains]
-### [C++ Libraries and Frameworks]
+* [Stack and heap](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Memory leaks](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
+* [Dangling pointers](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6)
