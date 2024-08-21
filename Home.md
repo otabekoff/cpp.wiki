@@ -1,15 +1,14 @@
-> ### This is where we create, write, edit, save, update, delete our drafts of documentation.
+> [!NOTE]
+> This is where we create, write, edit, save, update, delete our drafts of documentation.
 
-***
+> [!TIP]
+> If you want a further changes or editions you also may contribute.
 
-> ### As of this documentation is mostly for Uzbek readers, English version goes behind Uzbek version.
+> [!IMPORTANT]
+> This is not an official documentation of C++ and created by learner and enthusiast coders.
 
-> ### This is not an official documentation of C++ and created by learner and enthusiast coders.
+> [!WARNING]
+> As of this documentation is mostly for Uzbek readers, English version goes behind Uzbek version.
 
-***
-
-> ### If you want a further changes or editions you also may contribute.
-
-***
-
-> ### Live docs page and more contribution info is coming up!
+> [!CAUTION]
+> This is an ongoing draft! Live docs page and more contribution info is coming up!
