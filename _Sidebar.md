@@ -1,3 +1,8 @@
+<style>
+h2,h3,h4 {
+  border-bottom: 0;
+}
+</style>
 # I. Fundamentals of C++
 
 ## [Introduction to C++](Introduction-to-C++)
