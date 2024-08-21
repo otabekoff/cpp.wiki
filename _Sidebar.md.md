@@ -1,4 +1,4 @@
-## `I. Fundamentals of C++`
+## I. Fundamentals of C++
 
 ### [Introduction to C++](Introduction-to-C++)
 
