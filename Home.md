@@ -2,7 +2,7 @@
 > This is where we create, write, edit, save, update, delete our drafts of documentation.
 
 > [!TIP]
-> If you want a further changes or editions you also may contribute.
+> If you want some further changes or editions you also may contribute.
 
 > [!IMPORTANT]
 > This is not an official documentation of C++ and created by learner and enthusiast coders.
