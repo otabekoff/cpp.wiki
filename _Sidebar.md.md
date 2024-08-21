@@ -2,10 +2,10 @@
 
 ## [Introduction to C++](Introduction-to-C++)
 
-- [What is C++?](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6#what-is-c)
-- [History and evolution of C++](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6#history-and-evolution-of-c)
-- [Advantages and use cases of C++](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6#advantages-and-use-cases-of-c)
-- [Setting up a C++ development environment](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CC%A6%CC%A6#setting-up-a-c-development-environment)
+- [What is C++?](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CB%96%CB%96#what-is-c)
+- [History and evolution of C++](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CB%96%CB%96#history-and-evolution-of-c)
+- [Advantages and use cases of C++](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CB%96%CB%96#advantages-and-use-cases-of-c)
+- [Setting up a C++ development environment](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CB%96%CB%96#setting-up-a-c-development-environment)
 
 ## [Basic Syntax and Structure](Basic-Syntax-and-Structure)
 
