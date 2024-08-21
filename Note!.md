@@ -1,5 +1,3 @@
-# Note!
-
 > ### This is where we create, write, edit, save, update, delete our drafts of documentation.
 
 ***
