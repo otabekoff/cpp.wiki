@@ -1,6 +1,7 @@
+<style>h2 {border:0px solid transparent!important};.markdown-body h2 { border-bottom: 0px solid transparent!important}"</style>
 # I. Fundamentals of C++
 
-<h2 style="border:0px solid transparent!important">[Introduction to C++](Introduction-to-C++)</h2>
+## [Introduction to C++](Introduction-to-C++)
 
 * [What is C++?](https://github.com/otabekoff/cpp/wiki/Introduction-to-C++#what-is-c)
 * [History and evolution of C++](https://github.com/otabekoff/cpp/wiki/Introduction-to-C++#history-and-evolution-of-c)
@@ -102,3 +103,5 @@
 # Additional Topics
 ## [C++ for Specific Domains]
 ## [C++ Libraries and Frameworks]
+
+<style>h1,h2,h3,h4 { border-bottom: 0; } </style>
