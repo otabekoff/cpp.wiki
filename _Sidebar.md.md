@@ -2,15 +2,6 @@
 
 ## [Introduction to C++](Introduction-to-C++)
 
-- [What is C++?](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CB%96%CB%96#what-is-c)
-- [History and evolution of C++](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CB%96%CB%96#history-and-evolution-of-c)
-- [Advantages and use cases of C++](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CB%96%CB%96#advantages-and-use-cases-of-c)
-- [Setting up a C++ development environment](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CB%96%CB%96#setting-up-a-c-development-environment)
-
-# I. Fundamentals of C++
-
-## [Introduction to C++](Introduction-to-C++)
-
 * [What is C++?](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CB%96%CB%96#what-is-c)
 * [History and evolution of C++](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CB%96%CB%96#history-and-evolution-of-c)
 * [Advantages and use cases of C++](https://github.com/otabekoff/cpp/wiki/Introduction-to-C%CB%96%CB%96#advantages-and-use-cases-of-c)
