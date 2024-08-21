@@ -9,13 +9,13 @@
 
 ### [Basic Syntax and Structure](Basic-Syntax-and-Structure)
 
-* ##### C++ program structure
-* ##### Comments
-* ##### Variables and data types
-* ##### Operators
-* ##### Input/output
-* ##### Control flow
-* ##### Functions
+* [C++ program structure]()
+* [Comments]()
+* [Variables and data types]()
+* [Operators]()
+* [Input/output]()
+* [Control flow]()
+* [Functions]()
 
 ### [Data Structures](Data-Structures)
 
