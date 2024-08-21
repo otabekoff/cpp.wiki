@@ -1,5 +1,6 @@
-<style>h2 {border:0px solid transparent!important};.markdown-body h2 { border-bottom: 0px solid transparent!important}"</style>
+<h1 class="no-border" style="border-bottom:none!important">
 # I. Fundamentals of C++
+</div>
 
 ## [Introduction to C++](Introduction-to-C++)
 
