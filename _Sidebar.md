@@ -1,11 +1,6 @@
-<style>
-h2,h3,h4 {
-  border-bottom: 0;
-}
-</style>
 # I. Fundamentals of C++
 
-## [Introduction to C++](Introduction-to-C++)
+<h2 style="border:0px solid transparent!important">[Introduction to C++](Introduction-to-C++)</h2>
 
 * [What is C++?](https://github.com/otabekoff/cpp/wiki/Introduction-to-C++#what-is-c)
 * [History and evolution of C++](https://github.com/otabekoff/cpp/wiki/Introduction-to-C++#history-and-evolution-of-c)
