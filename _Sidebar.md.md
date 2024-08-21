@@ -1,4 +1,4 @@
-## `<h1>I. Fundamentals of C++</h1>`
+## `I. Fundamentals of C++`
 
 ### [Introduction to C++](Introduction-to-C++)
 
